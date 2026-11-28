@@ -11,3 +11,4 @@ if __name__=="__main__":
     college= sys.argv[3]
     city = sys.argv[4]
     student_details(name,USN,college,city)
+    print("filename:",sys.argv[0])
